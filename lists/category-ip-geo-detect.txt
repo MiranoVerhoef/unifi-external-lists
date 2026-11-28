@@ -235,7 +235,6 @@ geoip.co.uk
 geoip.com
 geoip.hu
 geoip.junglefrog.com
-geoip.nekudo.com
 geoip.noc.gov.ru
 geoip.online
 geoip.pandascore.co
@@ -251,6 +250,7 @@ geoipy.com
 geojs.io
 geolocation-db.com
 geolocation.com
+geomyip.com
 geoplugin.com
 geoplugin.net
 get-ipv4.com
@@ -439,8 +439,10 @@ ip-tracker.net
 ip-tracker.org
 ip-trap.com
 ip.3322.net
+ip.admin.io.vn
 ip.anoxinon.de
 ip.anysrc.net
+ip.api.skk.moe
 ip.app
 ip.cc
 ip.changeip.com
@@ -497,6 +499,7 @@ ip.spacecom.cc
 ip.sy
 ip.taobao.com
 ip.telecom24.link
+ip.teoh.io
 ip.tl
 ip.tyk.nu
 ip.urls.is
@@ -561,6 +564,7 @@ ip4.tw
 ip4.uz
 ip4only.me
 ip6.8n1.org
+ip6.admin.io.vn
 ip6.anysrc.net
 ip6.biz
 ip6.ch
@@ -943,6 +947,7 @@ ipsee.io
 ipsee.ru
 ipshow.de
 ipshow.me
+ipshu.com
 ipsimple.org
 ipsnapshot.com
 ipsorgu.com
@@ -980,6 +985,7 @@ ipv4.se
 ipv4.whatismyip.akamai.com
 ipv6-check-perf.radar.cloudflare.com
 ipv6-internet.yandex.net
+ipv6-ip.hetzner.com
 ipv6.ddnspod.com
 ipv6.gg
 ipv6.internet.yandex.net
@@ -1007,8 +1013,10 @@ ipw.cn
 ipwhitelist.dev
 ipwho.am
 ipwho.de
+ipwho.io
 ipwho.is
 ipwho.net
+ipwho.org
 ipwhois.app
 ipwhois.info
 ipwhois.io
@@ -1191,9 +1199,11 @@ myaddress.net
 myaddress.network
 myexternalip.com
 myip.ae
+myip.ai
 myip.al
 myip.at
 myip.baze.si
+myip.bg
 myip.by
 myip.casa
 myip.ch
@@ -1201,6 +1211,7 @@ myip.cl
 myip.cloud
 myip.co.il
 myip.com
+myip.com.au
 myip.com.br
 myip.com.tw
 myip.com.ua
@@ -1215,6 +1226,7 @@ myip.et
 myip.eu
 myip.expert
 myip.fi
+myip.foo
 myip.ge
 myip.happ.su
 myip.help
@@ -1243,6 +1255,7 @@ myip.mysau.com.au
 myip.network
 myip.ng
 myip.nl
+myip.now
 myip.omidx.org
 myip.one
 myip.online.com.kz
@@ -1258,13 +1271,17 @@ myip.serverplus.tw
 myip.sg
 myip.sh
 myip.sk
+myip.tech
 myip.telespex.com
 myip.tf
 myip.top
 myip.uz
 myip.valkos.by
 myip.vc
+myip.world
+myip.ws
 myip.wtf
+myip.xyz
 myip.yt
 myip.zone
 myip4.de
@@ -1328,6 +1345,7 @@ mypublicip.com
 mypublicip.io
 mypublicip.live
 mypublicip.net
+nekudo.com
 nemip.dk
 networkdatalabs.com
 nexip.online
@@ -1479,6 +1497,7 @@ ugtop.com
 utrace.de
 utrace.eu
 utrace.me
+v6ip.mail.ru
 v6test.ipgg.cn
 vermiip.com
 vermiip.es
@@ -1494,6 +1513,7 @@ vpnapi.io
 vpndetection.io
 vpndetection.net
 vpng.net
+vpnmentor.com
 wanip.at
 wanip.be
 wanip.cc
@@ -1508,6 +1528,7 @@ wasistmeineip.net
 watisjeipadres.nl
 watismijnipadres.net
 watismijnipadres.nl
+webbrowsertools.com
 webrtcleakshield.org
 wgetip.com
 wgetip.net

@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "f68dab92e2ce656bbd81a4ae424de79b179f0f77",
+  "upstream_revision": "33064264cf89ee6202d70c795d0df5bcc9888114",
   "total_lists": 1558,
   "published_lists": 1552,
   "omitted_lists": 6,
@@ -1911,7 +1911,7 @@
     },
     "category-ip-geo-detect": {
       "status": "published",
-      "domain_count": 1682,
+      "domain_count": 1703,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
