@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "33064264cf89ee6202d70c795d0df5bcc9888114",
+  "upstream_revision": "a8727b99c31d7868243010ebdafb65fbfb6d19d6",
   "total_lists": 1558,
   "published_lists": 1552,
   "omitted_lists": 6,
@@ -1778,7 +1778,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2162,
+      "domain_count": 2163,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -1855,14 +1855,14 @@
     },
     "category-games": {
       "status": "published",
-      "domain_count": 1183,
+      "domain_count": 1184,
       "skipped_regex": 4,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
     },
     "category-games-!cn": {
       "status": "published",
-      "domain_count": 884,
+      "domain_count": 885,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -2114,7 +2114,7 @@
     },
     "category-public-tracker": {
       "status": "published",
-      "domain_count": 434,
+      "domain_count": 262,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4179,7 +4179,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25785,
+      "domain_count": 25786,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -8645,7 +8645,7 @@
     },
     "snk": {
       "status": "published",
-      "domain_count": 3,
+      "domain_count": 4,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
