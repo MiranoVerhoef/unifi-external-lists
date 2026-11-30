@@ -9,6 +9,7 @@ css.aero
 digitalcombatsimulator.com
 fenixsim.com
 flight1.com
+flightfactor.aero
 flightsim.to
 flightsimlabs.com
 flightsimulator.azureedge.net
@@ -75,5 +76,6 @@ vatwa.net
 virtualisoftware.com
 x-plane.com
 x-plane.org
+x-updater.com
 xenviro.net
 xpilot-project.org

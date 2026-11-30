@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "a8727b99c31d7868243010ebdafb65fbfb6d19d6",
+  "upstream_revision": "5f39b26c07d316fe9fcb7cda29a62b3f86c16273",
   "total_lists": 1558,
   "published_lists": 1552,
   "omitted_lists": 6,
@@ -1806,7 +1806,7 @@
     },
     "category-flight-simulator": {
       "status": "published",
-      "domain_count": 79,
+      "domain_count": 81,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
