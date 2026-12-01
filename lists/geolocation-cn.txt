@@ -60,8 +60,6 @@
 123912.com
 123952.com
 123957.com
-123juzi.com
-123juzi.net
 123pan.cn
 123pan.com
 123panpay.com
@@ -1746,6 +1744,9 @@ chatdrama.net
 chatglm.cn
 chatqidian.cn
 chatqidian.net
+chatterfly.cn
+chatterfly.tencent.com
+chatterflycdn.com
 chattext.cn
 chatwrite.net
 chatxiaoxiang.com
@@ -3266,6 +3267,7 @@ gitcode.net
 gitdrone.cn
 gitee.com
 gitee.io
+giteeusercontent.com
 gitv.cn
 gitv.tv
 gjgbdszt.cn
@@ -7680,6 +7682,7 @@ wooyun.org
 woozooo.com
 woread.com.cn
 workbuddy.cn
+workbuddy.host
 workercn.cn
 worktile.com
 worldofship.cn

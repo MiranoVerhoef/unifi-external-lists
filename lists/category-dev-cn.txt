@@ -50,6 +50,7 @@ gitcode.com
 gitcode.net
 gitee.com
 gitee.io
+giteeusercontent.com
 gneec.com
 gneec.com.cn
 gneec3.com

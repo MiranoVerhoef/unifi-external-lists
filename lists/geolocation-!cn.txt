@@ -1364,6 +1364,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 alienware.ae
 alienware.at
@@ -1991,6 +1992,7 @@ apple-store.cn
 apple-store.net
 apple-store.wang
 apple-studies.com
+apple-support.akadns.net
 apple-tv-plus-press.apple.com
 apple-usa.net
 apple-watch.com.ru
@@ -2023,6 +2025,7 @@ apple.com.cn
 apple.com.co
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -5129,6 +5132,7 @@ ccstatic.org
 cdkworkshop.com
 cdmatech.com
 cdn-apple.com
+cdn-apple.com.akadns.net
 cdn-cn.apple-mapkit.com
 cdn-cn1.apple-mapkit.com
 cdn-cn2.apple-mapkit.com
@@ -5835,7 +5839,6 @@ conair.me
 conan.xxx
 conda.io
 config.uca.cloud.unity3d.com
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -11664,7 +11667,9 @@ icloud-isupport.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -13973,6 +13978,7 @@ lputil.com
 lqpjw.cyou
 lrfdsoftware.com
 lrysgee.xyz
+ls-apple.com.akadns.net
 lsawards.com
 lsj2.shop
 lsj40.xyz
@@ -17179,6 +17185,7 @@ orgypornonly.com
 orgyxxxhub.com
 orientalasianporn.com
 origin-a.akamaihd.net
+origin-apple.com.akadns.net
 origin.com
 origin.tv
 originalhulu.com
@@ -24379,7 +24386,6 @@ wwis-dubc1-vip99.adobe.com
 wwr-stardom.com
 wwtbam.com
 www-bestbuystores.com
-www-cdn.icloud.com.akadns.net
 www-facebook.com
 www-google-analytics.l.google.com
 www-googletagmanager.l.google.com

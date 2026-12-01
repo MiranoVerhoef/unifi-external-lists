@@ -340,6 +340,7 @@ alibabacloud.com.hk
 alibabacloud.com.my
 alibabacloud.com.sg
 alibabacloud.com.tw
+alibabacloudsso.com
 alicloud.com
 alienware.ae
 alienware.at
@@ -651,6 +652,7 @@ apple-store.cn
 apple-store.net
 apple-store.wang
 apple-studies.com
+apple-support.akadns.net
 apple-tv-plus-press.apple.com
 apple-usa.net
 apple-watch.com.ru
@@ -683,6 +685,7 @@ apple.com.cn
 apple.com.co
 apple.com.de
 apple.com.do
+apple.com.edgekey.net
 apple.com.gr
 apple.com.gy
 apple.com.jm
@@ -2016,6 +2019,7 @@ ccpsx.com
 cdkworkshop.com
 cdmatech.com
 cdn-apple.com
+cdn-apple.com.akadns.net
 cdn-cn.apple-mapkit.com
 cdn-cn1.apple-mapkit.com
 cdn-cn2.apple-mapkit.com
@@ -2279,7 +2283,6 @@ compass-system.com
 compass-systems.com
 componentkit.org
 compresspdf.new
-configuration-lb.ls-apple.com.akadns.net
 configuration.apple.com
 configuration.apple.com.akadns.net
 configuration.ls.apple.com
@@ -4337,7 +4340,9 @@ icloud-isupport.com
 icloud-sandbox.com
 icloud.ch
 icloud.com
+icloud.com.akadns.net
 icloud.com.cn
+icloud.com.edgekey.net
 icloud.de
 icloud.ee
 icloud.fi
@@ -5242,6 +5247,7 @@ lovebeatsdr.com
 lovemarca.com
 lovina.app
 lrfdsoftware.com
+ls-apple.com.akadns.net
 luckysrv.de
 lunchwithpype.com
 lvcampaign.com
@@ -6203,6 +6209,7 @@ oraclefoundation.org
 oracleimg.com
 oracleinfinity.io
 orbitera.com
+origin-apple.com.akadns.net
 orithegame.com
 orthopaedic-cadcam.com
 orthotics-cadcam.com
@@ -7996,7 +8003,6 @@ wwis-dubc1-vip97.adobe.com
 wwis-dubc1-vip98.adobe.com
 wwis-dubc1-vip99.adobe.com
 wwtbam.com
-www-cdn.icloud.com.akadns.net
 www-facebook.com
 www-google-analytics.l.google.com
 www-googletagmanager.l.google.com
