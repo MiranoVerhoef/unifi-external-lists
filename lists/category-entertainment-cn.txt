@@ -1,4 +1,5 @@
 11222.cn
+123u.com
 13a.com
 17173.com
 17173cdn.com
@@ -61,6 +62,7 @@
 71acg.net
 71edge.com
 7k7k.com
+7road.com
 91q.com
 97ting.com
 9game.cn
@@ -214,6 +216,7 @@ chattext.cn
 chatwrite.net
 chatxiaoxiang.com
 chatyuewen.cn
+chinahpsy.com
 chuapp.com
 chunithm.wahlap.com
 cibn.cc
@@ -380,6 +383,7 @@ gamemei.com
 gameres.com
 gamersky.com
 gamewower.com
+gaoshouyou.com
 gcloudcs.com
 gcloudcstest.com
 gcloudcstestonly.com
@@ -428,6 +432,7 @@ hongshu.com
 hongxiu.com
 hotread.com
 huajiao.com
+huanle.com
 huasheng.cn
 hunaniptv.com
 hunantv.com
@@ -500,6 +505,8 @@ jiaoyimao.com
 jiuyue919.com
 jjwxc.net
 juequling.com
+juwan.com
+juxia.com
 jvcsmart.cn
 jvcsmart.com.cn
 kajicam.com
@@ -515,6 +522,7 @@ ksapisrv.com
 kskwai.com
 kspkg.com
 ktv.com
+ku25.com
 ku6.com
 ku6cdn.com
 ku6img.com
@@ -570,6 +578,7 @@ letv.com
 letvcdn.com
 letvimg.com
 leyuansu.com
+lezi.com
 lifexue.com
 lingxigames.com
 lizhi.fm
@@ -584,6 +593,7 @@ log3-applog.fqnovel.com
 log5-applog-hl.fqnovel.com
 log5-applog.fqnovel.com
 longtugame.com
+lovengame.com
 lrts.me
 lsplayer.com
 lstat.youku.com
@@ -742,7 +752,9 @@ rtlog3-applog-hl.fqnovel.com
 rtlog3-applog.fqnovel.com
 rtlog5-applog-hl.fqnovel.com
 rtlog5-applog.fqnovel.com
+ruyi.cn
 s-adashx.ut.youku.com
+sanguosha.cn
 sanguosha.com
 sao.cn
 saolife.com
@@ -757,6 +769,7 @@ seasungames.com
 seasunwbl.com
 sfacg.com
 sgamer.com
+shengfm.cn
 shengqugames.com
 shoutanjjj.com
 showstart.com
@@ -839,6 +852,7 @@ vrzwk.net
 vrzwk.top
 vsread.com
 wahlap.net
+wan.com
 wanmei.com
 wanwan4399.com
 wasu.cn
@@ -907,6 +921,7 @@ ykad-data.youku.com
 ykimg.alicdn.com
 ykimg.com
 yo9.com
+yokagames.com
 yokaverse.com
 youba.com
 youku.com
@@ -941,4 +956,6 @@ zhuoyou.com
 zhuoyuegame.com
 zjshulong.com
 zongheng.com
+zt-g.com
+ztgame.com
 zx.com

@@ -3,6 +3,8 @@
 17zuoye.com
 17zuoye.net
 21cnjy.com
+53inside.com
+53zaixian.com
 91yunxiao.com
 aiyunxiao.com
 aoshu.com
@@ -13,6 +15,8 @@ baicizhan.org
 banmaaike.com
 banxiaoer.com
 banxiaoer.net
+baoxuexi.cn
+baoxuexiedu.com
 baydn.com
 bczcdn.com
 bczeducation.cn
@@ -46,6 +50,7 @@ dgjy.net
 dict.cn
 diyifanwen.com
 duifene.com
+dxsbb.com
 edu.cn
 eduei.com
 eduu.com
@@ -73,6 +78,7 @@ gfbzb.net
 gk100.com
 guojibk.com
 gzasc.com
+hanyuguoxue.com
 haofenshu.com
 hep.com.cn
 hjapi.com
@@ -94,6 +100,7 @@ jyeoo.net
 jzagile.com
 keboyunxiao.com
 ketangpai.com
+kmf.com
 koocdn.com
 koolearn.com
 koopass.com
@@ -102,6 +109,7 @@ liulishuo.com
 llsapp.com
 llscdn.com
 llsserver.com
+lxzwedu.com
 magedu.com
 maimemo.com
 maimemostatus.com
@@ -111,6 +119,7 @@ modex.com.cn
 mojidict.com
 mooc.cn
 moocs.unipus.cn
+muchong.com
 mypep.cn
 nattest-china.com
 ncss.cn
@@ -142,8 +151,10 @@ shanbay.com
 shareintelli.com
 sksight.com
 smartedu.cn
+sparke.cn
 speiyou.com
 study.163.com
+stzy.com
 sydw8.com
 syh.zybang.com
 szu.app
@@ -163,6 +174,7 @@ xiguacity.cn
 xir.cn
 xiyouyingyu.com
 xkw.com
+xmcimg.com
 xueersi.com
 xuetangx.com
 ybccode.com

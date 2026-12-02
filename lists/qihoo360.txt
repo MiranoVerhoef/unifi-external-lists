@@ -8,6 +8,7 @@
 360.net
 360chou.com
 360daikuan.com
+360dlcdn.com
 360huzhubao.com
 360jie.com
 360jinrong.net
@@ -20,6 +21,7 @@
 360safe.com
 360scdn.com
 360shouji.com
+360shuke.com
 360sjyh.cn
 360so.com
 360sou.cn
@@ -37,6 +39,7 @@ appjiagu.com
 baomitu.com
 beifangsl.cn
 c.sayhi.360.cn
+dhrest.com
 dhsvc.cn
 fenxi.360.cn
 fenxi.com
@@ -70,6 +73,8 @@ qhres.com
 qhres2.com
 qhstatic.com
 qhupdate.com
+qifu.com
+qifu.tech
 qihoo.com
 qihoo.net
 qihuapi.cn

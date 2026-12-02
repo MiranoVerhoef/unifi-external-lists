@@ -1,3 +1,4 @@
+123u.com
 17173.com
 17173cdn.com
 17roco.com
@@ -45,6 +46,7 @@
 71acg.com
 71acg.net
 7k7k.com
+7road.com
 9game.cn
 9xgame.com
 abdf002.com
@@ -121,6 +123,7 @@ heroesports.com
 herogame.com
 hgto.cc
 hkgcloudcs.com
+huanle.com
 hycdn.cn
 hycdn.com
 hypergryph.cn
@@ -135,6 +138,8 @@ img4399.com
 jiaoyimao.cn
 jiaoyimao.com
 juequling.com
+juwan.com
+ku25.com
 kurobbs.com
 kurogame.com
 kurogame.xyz
@@ -145,9 +150,11 @@ langrenclub.com
 laohu.com
 ledu.com
 leyuansu.com
+lezi.com
 lingxigames.com
 log-upload.mihoyo.com
 longtugame.com
+lovengame.com
 ludosuperstar.cn
 ludoworld.net
 mahjongai.net
@@ -201,6 +208,8 @@ roblox.cn
 roblox.qq.com
 robloxdev.cn
 roco.qq.com
+ruyi.cn
+sanguosha.cn
 sanguosha.com
 sccreator.cn
 sccreators.cn
@@ -251,6 +260,7 @@ vrzwk.com
 vrzwk.net
 vrzwk.top
 wahlap.net
+wan.com
 wanmei.com
 wanwan4399.com
 wcbygame.com
@@ -281,6 +291,7 @@ yeyoucdn.com
 ygduoyi.com
 yingxiong.com
 yjwujian.cn
+yokagames.com
 yokaverse.com
 youba.com
 yuanshen.com
@@ -296,4 +307,6 @@ zcjbgame.com
 zhuoyou.com
 zhuoyuegame.com
 zjshulong.com
+zt-g.com
+ztgame.com
 zx.com

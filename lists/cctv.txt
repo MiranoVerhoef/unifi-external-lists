@@ -1,6 +1,7 @@
 ad.cctv.com
 cctv.cn
 cctv.com
+cctv.com.cn
 cctv4g.com
 cctvlib.cn
 cctvlib.com.cn
@@ -13,6 +14,7 @@ chinaepg.cn
 chinalive.com
 chinaott.com
 citv.net.cn
+cmgadx.com
 cnms.net.cn
 cntv.cn
 cntv.com.cn
@@ -38,6 +40,7 @@ xn--fiq53l90et9fpncc7joo6apn8a.cn
 xn--kprv4ewxfr9cpxcc7joo6apn8a.cn
 xn--kprv4ewxfr9cpxcc7joo6apn8a.xn--fiqs8s
 yangshipin.cn
+yspapp.cn
 zggbdszt.cn
 zggbdszt.com.cn
 zggbdszt.net.cn
