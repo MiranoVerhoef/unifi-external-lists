@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "b4cfb0ef8b9f60ca07e07f41bb9497f94f216709",
-  "total_lists": 1560,
-  "published_lists": 1554,
+  "upstream_revision": "ec32dd6051e204b1eee0727b0ddd5bb281f783df",
+  "total_lists": 1561,
+  "published_lists": 1555,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 219,
+      "domain_count": 223,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 219,
+      "domain_count": 223,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8583,
+      "domain_count": 8586,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -2660,10 +2660,10 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8604,
+      "domain_count": 8639,
       "skipped_regex": 3,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 49
+      "skipped_invalid_or_single_label": 48
     },
     "cnb": {
       "status": "published",
@@ -4186,17 +4186,17 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25793,
+      "domain_count": 25796,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8604,
+      "domain_count": 8639,
       "skipped_regex": 3,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 18
+      "skipped_invalid_or_single_label": 17
     },
     "gettyimages": {
       "status": "published",
@@ -6363,7 +6363,14 @@
     },
     "meta": {
       "status": "published",
-      "domain_count": 556,
+      "domain_count": 559,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "meta-ai": {
+      "status": "published",
+      "domain_count": 8,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -7850,7 +7857,7 @@
       "domain_count": 113,
       "skipped_regex": 0,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 4
+      "skipped_invalid_or_single_label": 3
     },
     "qimao": {
       "status": "published",
@@ -9488,14 +9495,14 @@
       "domain_count": 0,
       "skipped_regex": 0,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 829
+      "skipped_invalid_or_single_label": 817
     },
     "tld-cn": {
       "status": "no-compatible-domains",
       "domain_count": 0,
       "skipped_regex": 0,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 49
+      "skipped_invalid_or_single_label": 48
     },
     "tld-opennic": {
       "status": "no-compatible-domains",

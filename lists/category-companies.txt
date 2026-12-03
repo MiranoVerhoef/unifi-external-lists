@@ -298,9 +298,11 @@ aggresmart.com
 ai-robotics.gmo
 ai-web3.gmo
 ai.google.dev
+ai.meta.com
 ai.studio
 aicode.googleapis.com
 aida.googleapis.com
+aidemos.meta.com
 air-watch.com
 airgonetworks.com
 airgunstudio.com
@@ -7611,6 +7613,7 @@ vezet.ru
 vfabric.net
 vfsforgit.com
 vfsforgit.org
+vibes.ai
 videobreakdown.com
 videochampion.com
 videoindexer.ai

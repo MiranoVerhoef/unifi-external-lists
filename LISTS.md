@@ -3,7 +3,7 @@
 Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community).
 Unsupported regexes and keywords are omitted.
 
-Published lists: **1554** of **1560**.
+Published lists: **1555** of **1561**.
 
 | List | Domains | Skipped regex | Skipped keyword |
 | --- | ---: | ---: | ---: |
@@ -220,8 +220,8 @@ Published lists: **1554** of **1560**.
 | [category-ads-all](lists/category-ads-all.txt) | 909 | 1 | 0 |
 | [category-ads-and-telemetry](lists/category-ads-and-telemetry.txt) | 890 | 1 | 0 |
 | [category-ads-ir](lists/category-ads-ir.txt) | 7 | 0 | 0 |
-| [category-ai-!cn](lists/category-ai-!cn.txt) | 219 | 1 | 0 |
-| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 219 | 1 | 0 |
+| [category-ai-!cn](lists/category-ai-!cn.txt) | 223 | 1 | 0 |
+| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 223 | 1 | 0 |
 | [category-ai-cn](lists/category-ai-cn.txt) | 133 | 0 | 0 |
 | [category-ai-ru](lists/category-ai-ru.txt) | 13 | 0 | 0 |
 | [category-android-app-download](lists/category-android-app-download.txt) | 11 | 0 | 0 |
@@ -243,7 +243,7 @@ Published lists: **1554** of **1560**.
 | [category-cn-expat](lists/category-cn-expat.txt) | 384 | 0 | 0 |
 | [category-collaborate-cn](lists/category-collaborate-cn.txt) | 26 | 0 | 0 |
 | [category-communication](lists/category-communication.txt) | 160 | 0 | 0 |
-| [category-companies](lists/category-companies.txt) | 8583 | 6 | 0 |
+| [category-companies](lists/category-companies.txt) | 8586 | 6 | 0 |
 | [category-consent-management](lists/category-consent-management.txt) | 14 | 0 | 0 |
 | [category-container](lists/category-container.txt) | 9 | 1 | 0 |
 | [category-cryptocurrency](lists/category-cryptocurrency.txt) | 241 | 0 | 0 |
@@ -386,7 +386,7 @@ Published lists: **1554** of **1560**.
 | [cloudns](lists/cloudns.txt) | 2 | 0 | 0 |
 | [clubhouse](lists/clubhouse.txt) | 3 | 0 | 0 |
 | [cmb](lists/cmb.txt) | 22 | 0 | 0 |
-| [cn](lists/cn.txt) | 8604 | 3 | 0 |
+| [cn](lists/cn.txt) | 8639 | 3 | 0 |
 | [cnb](lists/cnb.txt) | 2 | 0 | 0 |
 | [cnbc](lists/cnbc.txt) | 3 | 0 | 0 |
 | [cnbeta](lists/cnbeta.txt) | 3 | 0 | 0 |
@@ -604,8 +604,8 @@ Published lists: **1554** of **1560**.
 | [geetest](lists/geetest.txt) | 2 | 0 | 0 |
 | [gemfury](lists/gemfury.txt) | 6 | 0 | 0 |
 | [genotek-ru](lists/genotek-ru.txt) | 9 | 0 | 0 |
-| [geolocation-!cn](lists/geolocation-!cn.txt) | 25793 | 158 | 0 |
-| [geolocation-cn](lists/geolocation-cn.txt) | 8604 | 3 | 0 |
+| [geolocation-!cn](lists/geolocation-!cn.txt) | 25796 | 158 | 0 |
+| [geolocation-cn](lists/geolocation-cn.txt) | 8639 | 3 | 0 |
 | [gettyimages](lists/gettyimages.txt) | 25 | 0 | 0 |
 | [getui](lists/getui.txt) | 7 | 0 | 0 |
 | [gfycat](lists/gfycat.txt) | 1 | 0 | 0 |
@@ -914,7 +914,8 @@ Published lists: **1554** of **1560**.
 | [meituan](lists/meituan.txt) | 19 | 0 | 0 |
 | [meizu](lists/meizu.txt) | 6 | 0 | 0 |
 | [messenger](lists/messenger.txt) | 4 | 0 | 0 |
-| [meta](lists/meta.txt) | 556 | 0 | 0 |
+| [meta](lists/meta.txt) | 559 | 0 | 0 |
+| [meta-ai](lists/meta-ai.txt) | 8 | 0 | 0 |
 | [metabrainz](lists/metabrainz.txt) | 8 | 0 | 0 |
 | [metacritic](lists/metacritic.txt) | 1 | 0 | 0 |
 | [metart](lists/metart.txt) | 5 | 0 | 0 |

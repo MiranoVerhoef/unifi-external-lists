@@ -457,6 +457,7 @@
 95598pay.com
 95ykf.com
 962.net
+96225.com
 9718.com
 97973.com
 97ting.com
@@ -1231,6 +1232,7 @@ bjctyiptv.cn
 bjd.com.cn
 bjinfobank.com
 bjnews.com.cn
+bjsubway.com
 bjyouth.gov.cn
 bjyouth.net
 bkapigw.com
@@ -2298,6 +2300,7 @@ ctripgslb.net
 ctripteam.com
 ctsbw.com
 ctsec.com
+cttic.cn
 ctvpost.com
 ctwcdn.cn
 ctxcdn.cn
@@ -2342,6 +2345,8 @@ cxzx10086.cn
 cy.com
 cyagen.com
 cybtc.com
+cyctapp.cn
+cyctapp.com
 cydiabc.top
 cyol.com
 cyol.net
@@ -2620,6 +2625,7 @@ dongchedi.com
 dongchediapp.com
 dongdianqiu.com
 dongguantoday.com
+dongguantong.com.cn
 dongjiao.cc
 dongjiaoapp.com
 dongqiudi.com
@@ -3048,6 +3054,7 @@ flyme.cn
 flyme.com
 flymeauto.com
 fm365.com
+fmetro.net
 fn-mart.com
 fnjiasu.com
 fnnas.com
@@ -3191,6 +3198,7 @@ fymallqa7.com
 fymallqa9.com
 fzaqjy.com
 fzfinancing.com
+fzmtr.com
 fzwqq.com
 g.163.com
 g.click.taobao.com
@@ -3238,6 +3246,7 @@ gcores.com
 gdctyiptv.cn
 gdjdxy.com
 gdliontech.com
+gdpass.com
 gdrc.com
 gdt.qq.com
 gdtimg.com
@@ -3447,9 +3456,15 @@ gzcqs.com
 gzctyiptv.cn
 gzjkoa.com
 gzlzfm.com
+gzmtr.cc
+gzmtr.cn
+gzmtr.com
+gzmtrticket.com
 gztv.com
 gzurl.cn
 gzwanju.com
+gzyct.com
+gzyctyxgs.cn
 gzyowin.com
 h-adashx.ut.ele.me
 h-adashx.ut.taobao.com
@@ -3625,6 +3640,7 @@ hktheone.com
 hlgdata.com
 hlzqgs.com
 hm.baidu.com
+hmhpay.com
 hmma.baidu.com
 hmxs.cn
 hn-cbec.com
@@ -3882,6 +3898,11 @@ hzchengdun.com
 hzchengdun.net
 hzdtv.tv
 hzman.net
+hzmetro.cn
+hzmetro.com
+hzmetro.com.cn
+hzmetro.net
+i-amtr.com
 i.snssdk.com
 i2oo.cn
 i360mall.com
@@ -4889,6 +4910,7 @@ lingkou.com
 lingkou.xyz
 linglong.space
 linglonglife.com
+lingnanpass.com
 lingshoujia.com
 lingxigames.com
 lingxing.com
@@ -5344,7 +5366,9 @@ mti100.com
 mtime.cn
 mtime.com
 mting.info
+mtr.bj.cn
 mtrace.qq.com
+mtrsz.com.cn
 mtyun.com
 mucang.cn
 mucfc.com
@@ -6342,6 +6366,7 @@ sh.file.myqcloud.com
 shanbay.com
 shang360.com
 shangc.net
+shanghaipass.com.cn
 shanghairc.com
 shanghongbei.com
 shangshi360.com
@@ -6370,6 +6395,7 @@ shengyizhuanjia.com
 shenjing.com
 shenmayouxi.com
 shenzhenair.com
+shenzhenmc.com
 shenzhentong.com
 sheui.com
 shfft.com
@@ -6675,6 +6701,8 @@ szhdy.com
 szhk.com
 szjlc.cn
 szlcsc.com
+szlhtram.com
+szmc.net
 sznews.com
 szpgm.com
 szse.cn
@@ -8000,8 +8028,13 @@ xkw.com
 xlcx.cn
 xmcdn.com
 xmcimg.com
+xmecard.com
+xmgdjt.com.cn
+xmgdjt.net
+xmgdjt.net.cn
 xmhouse.com
 xmoj.tech
+xn--ces58mzziik1c.com
 xn--fiq53l6wcx3kp9bc7joo6apn8a.cn
 xn--fiq53l6wcx3kp9bc7joo6apn8a.xn--fiqs8s
 xn--fiq53l90et9fpncc7joo6apn8a.cn
@@ -8070,6 +8103,7 @@ y43f6.cn
 yaduo.com
 yahui.cc
 yamibo.com
+yangct.cn
 yangkeduo.com
 yangshipin.cn
 yangtse.com
@@ -8220,6 +8254,7 @@ youzhiyouxing.com
 youzu.com
 yowhale.com
 yoyojie.com
+yoyoticket.com
 yoyou.com
 ypppt.com
 yqb.com
