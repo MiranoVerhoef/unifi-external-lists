@@ -54,6 +54,7 @@ aliexpress.ru
 alihealth.hk
 alipay.hk
 alipaymo.com
+analytics.tiktok.com
 anker-in.com
 anker.com
 ankersolix.com
@@ -165,6 +166,7 @@ didiglobal.com
 didimobility.co.jp
 dola.com
 dreamcast.hk
+dt.dbankcloud.ru
 easebar.com
 emsec.hk
 esp32.com
@@ -199,6 +201,7 @@ hg-cdn.com
 hhtravel.com.tw
 hk.file.myqcloud.com
 hk.weibo.com
+htrace.wetvinfo.com
 huaweicloud-dns.net
 huaweicloud-dns.org
 ibytedtos.com

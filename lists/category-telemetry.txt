@@ -151,6 +151,8 @@ monitor.music.qq.com
 monitor.uu.qq.com
 mtrace.qq.com
 nelreports.net
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 o4504926511693824.ingest.sentry.io

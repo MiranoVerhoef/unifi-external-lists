@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "dbc72aba07463d0fa61f5767079969983d7cd80f",
+  "upstream_revision": "e96d9407f8fab68950769407ffcc0b0aa44cc2d2",
   "total_lists": 1561,
   "published_lists": 1555,
   "omitted_lists": 6,
@@ -1470,21 +1470,21 @@
     },
     "category-ads": {
       "status": "published",
-      "domain_count": 849,
+      "domain_count": 851,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-all": {
       "status": "published",
-      "domain_count": 909,
+      "domain_count": 911,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-and-telemetry": {
       "status": "published",
-      "domain_count": 890,
+      "domain_count": 892,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 223,
+      "domain_count": 227,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 223,
+      "domain_count": 227,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1638,7 +1638,7 @@
     },
     "category-cn-expat": {
       "status": "published",
-      "domain_count": 384,
+      "domain_count": 387,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2254,7 +2254,7 @@
     },
     "category-telemetry": {
       "status": "published",
-      "domain_count": 237,
+      "domain_count": 239,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8639,
+      "domain_count": 8636,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25797,
+      "domain_count": 25801,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8639,
+      "domain_count": 8636,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -7224,7 +7224,7 @@
     },
     "openai": {
       "status": "published",
-      "domain_count": 24,
+      "domain_count": 28,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
