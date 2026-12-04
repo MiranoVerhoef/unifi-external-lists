@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "ec32dd6051e204b1eee0727b0ddd5bb281f783df",
+  "upstream_revision": "dbc72aba07463d0fa61f5767079969983d7cd80f",
   "total_lists": 1561,
   "published_lists": 1555,
   "omitted_lists": 6,
@@ -1582,7 +1582,7 @@
     },
     "category-bank-ru": {
       "status": "published",
-      "domain_count": 358,
+      "domain_count": 359,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1806,7 +1806,7 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 662,
+      "domain_count": 663,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
@@ -2142,7 +2142,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2444,
+      "domain_count": 2445,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25796,
+      "domain_count": 25797,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
