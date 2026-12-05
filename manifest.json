@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "e96d9407f8fab68950769407ffcc0b0aa44cc2d2",
+  "upstream_revision": "3b638b55da25c985a89e9e00fe124030dea87eab",
   "total_lists": 1561,
   "published_lists": 1555,
   "omitted_lists": 6,
@@ -1344,7 +1344,7 @@
     },
     "bybit": {
       "status": "published",
-      "domain_count": 16,
+      "domain_count": 22,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1680,7 +1680,7 @@
     },
     "category-cryptocurrency": {
       "status": "published",
-      "domain_count": 241,
+      "domain_count": 247,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25801,
+      "domain_count": 25807,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73

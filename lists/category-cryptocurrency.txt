@@ -75,6 +75,9 @@ bybit.ada.support
 bybit.biz
 bybit.cloud
 bybit.com
+bybit.eu
+bybit.kz
+bybit.org
 bybitglobal.com
 bycbe.com
 bycsi.com
@@ -118,6 +121,8 @@ ethereum.org
 etherscan.io
 fantom.foundation
 fantom.network
+ffbbbdc6d3c353211fe2ba39c9f744cd.com
+ffe390afd658c19dcbf707e0597b846d.de
 fiat24.com
 flare.network
 fundingrates.xyz
@@ -227,6 +232,7 @@ wisecoin.com
 wiseid.com
 wisekey.com
 wisekey.com.hk
+wsot2022.com
 wynd.network
 wyndlabs.ai
 xhpjc6-cdn-settings.appsflyersdk.com
