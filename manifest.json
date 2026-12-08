@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "3b638b55da25c985a89e9e00fe124030dea87eab",
+  "upstream_revision": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
   "total_lists": 1561,
   "published_lists": 1555,
   "omitted_lists": 6,
