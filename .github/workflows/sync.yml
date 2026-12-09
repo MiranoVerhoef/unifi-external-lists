@@ -10,6 +10,7 @@ on:
     paths:
       - .github/workflows/sync.yml
       - scripts/convert.py
+      - scripts/fetch_lgwebostv.py
       - tests/test_convert.py
 
 permissions:
@@ -39,8 +40,10 @@ jobs:
 
       - name: Generate lists
         run: |
+          python3 scripts/fetch_lgwebostv.py --output "$RUNNER_TEMP/lgwebostv.txt"
           python3 scripts/convert.py \
             --source upstream/data \
+            --lgwebos "$RUNNER_TEMP/lgwebostv.txt" \
             --output lists \
             --manifest manifest.json \
             --catalog LISTS.md \

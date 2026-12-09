@@ -146,6 +146,7 @@ et-ad-lgsmartad-com.aws-prd.net
 et-info-lgsmartad-com.aws-prd.net
 et-rdx2-lgtvsdp-com.aws-prd.net
 eu7-info-lgsmartad-com.aws-prd.net
+eu7-rdx2-lgtvsdp-com.aws-prd.net
 fi-ad-lgsmartad-com.aws-prd.net
 fi-info-lgsmartad-com.aws-prd.net
 fi-rdx2-lgtvsdp-com.aws-prd.net
@@ -265,6 +266,7 @@ lu-ad-lgsmartad-com.aws-prd.net
 lu-rdx2-lgtvsdp-com.aws-prd.net
 lv-ad-lgsmartad-com.aws-prd.net
 lv-info-lgsmartad-com.aws-prd.net
+lv-rdx2-lgtvsdp-com.aws-prd.net
 ly-ad-lgsmartad-com.aws-prd.net
 ly-info-lgsmartad-com.aws-prd.net
 ly-rdx2-lgtvsdp-com.aws-prd.net

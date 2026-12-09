@@ -43,6 +43,21 @@ class ConverterTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "not found"):
             resolve_all(*load_lists(self.data))
 
+    def test_lgwebos_is_published_after_output_rebuild(self):
+        self.add("netflix", "netflix.com\n")
+        lgwebos = self.base / "lgwebostv.txt"
+        lgwebos.write_text("tracker.example.com\n", encoding="utf-8")
+        output = self.base / "lists"
+        output.mkdir()
+        (output / "lgwebostv.txt").write_text("stale.example.com\n", encoding="utf-8")
+        catalog = self.base / "LISTS.md"
+        report = export(self.data, output, self.base / "manifest.json", catalog, "test", lgwebos)
+        self.assertEqual((output / "lgwebostv.txt").read_text(), "tracker.example.com\n")
+        self.assertEqual(report["total_lists"], 2)
+        self.assertEqual(report["published_lists"], 2)
+        self.assertEqual(report["lists"]["lgwebostv"]["source"], "https://github.com/hagezi/dns-blocklists")
+        self.assertIn("[lgwebostv](lists/lgwebostv.txt) | 1", catalog.read_text(encoding="utf-8"))
+
     def test_detect_circular_include(self):
         self.add("a", "include:b\n")
         self.add("b", "include:a\n")
