@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "9841dd80a8f23c0281e7c8f1d568037694b3b40c",
+  "upstream_revision": "117f1c1d51b2cabce0a7e9bb6ce4e4861e222550",
   "total_lists": 1561,
   "published_lists": 1555,
   "omitted_lists": 6,
@@ -1498,21 +1498,21 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 227,
+      "domain_count": 229,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 227,
+      "domain_count": 229,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-cn": {
       "status": "published",
-      "domain_count": 133,
+      "domain_count": 131,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2037,7 +2037,7 @@
     },
     "category-ntp": {
       "status": "published",
-      "domain_count": 116,
+      "domain_count": 113,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8636,
+      "domain_count": 8634,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25807,
+      "domain_count": 25806,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8636,
+      "domain_count": 8634,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
