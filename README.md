@@ -18,6 +18,8 @@ https://raw.githubusercontent.com/MiranoVerhoef/unifi-external-lists/main/lists/
 
 Other examples: [YouTube](lists/youtube.txt) · [Disney](lists/disney.txt) · [Google](lists/google.txt)
 
+To block LG webOS trackers, import the [lgwebostv list](lists/lgwebostv.txt) and use it in a block policy.
+
 ## Updates
 
 GitHub Actions checks for updates every **6 hours**. Changes to existing lists and newly added upstream lists are published automatically. UniFi refreshes the URLs on its own schedule.
@@ -34,3 +36,5 @@ See [all available lists](LISTS.md) for the generated list index.
 ## Source
 
 Domain data: [v2fly/domain-list-community](https://github.com/v2fly/domain-list-community) (MIT License; see [UPSTREAM_LICENSE](UPSTREAM_LICENSE)). This project is not affiliated with Ubiquiti or V2Fly.
+
+The LG webOS list is adapted from [HaGeZi's LG webOS Tracker](https://github.com/hagezi/dns-blocklists/blob/main/adblock/native.lgwebos.txt) under the [GNU GPL v3](HAGEZI_LICENSE). This repository's conversion, first contributed by Jon Archer on 14 November 2026, extracts domains from the Adblock source and sorts and deduplicates them for UniFi.

@@ -110,8 +110,18 @@ def resolve_all(rules: dict[str, set[Rule]], includes: dict[str, list[Include]])
     return resolved
 
 
-def export(source: Path, output: Path, manifest: Path, catalog: Path, revision: str) -> dict:
+def export(
+    source: Path, output: Path, manifest: Path, catalog: Path, revision: str,
+    lgwebos: Path | None = None,
+) -> dict:
     all_rules = resolve_all(*load_lists(source))
+    if lgwebos is not None:
+        if "lgwebostv" in all_rules:
+            raise ValueError("V2Fly already provides a list named lgwebostv")
+        all_rules["lgwebostv"] = frozenset(
+            Rule("domain", domain, frozenset())
+            for domain in lgwebos.read_text(encoding="utf-8").splitlines()
+        )
     if output.exists():
         shutil.rmtree(output)
     output.mkdir(parents=True)
@@ -130,6 +140,8 @@ def export(source: Path, output: Path, manifest: Path, catalog: Path, revision: 
             "skipped_keyword": sum(r.kind == "keyword" for r in entries),
             "skipped_invalid_or_single_label": sum(r.kind in SUPPORTED and not valid_domain(r.value) for r in entries),
         }
+    if lgwebos is not None:
+        metadata["lgwebostv"]["source"] = "https://github.com/hagezi/dns-blocklists"
 
     report = {
         "upstream": "https://github.com/v2fly/domain-list-community",
@@ -145,7 +157,12 @@ def export(source: Path, output: Path, manifest: Path, catalog: Path, revision: 
     lines = [
         "# Available UniFi External Lists", "",
         "Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community).",
-        "Unsupported regexes and keywords are omitted.", "",
+        "Unsupported regexes and keywords are omitted.",
+    ]
+    if lgwebos is not None:
+        lines.append("The [LG webOS tracker list](lists/lgwebostv.txt) comes from [HaGeZi](https://github.com/hagezi/dns-blocklists).")
+    lines += [
+        "",
         f"Published lists: **{published}** of **{len(all_rules)}**.", "",
         "| List | Domains | Skipped regex | Skipped keyword |",
         "| --- | ---: | ---: | ---: |",
@@ -164,8 +181,9 @@ def main() -> None:
     parser.add_argument("--manifest", type=Path, default=Path("manifest.json"))
     parser.add_argument("--catalog", type=Path, default=Path("LISTS.md"))
     parser.add_argument("--revision", default="unknown")
+    parser.add_argument("--lgwebos", type=Path, help="Preconverted HaGeZi LG webOS tracker list")
     args = parser.parse_args()
-    result = export(args.source, args.output, args.manifest, args.catalog, args.revision)
+    result = export(args.source, args.output, args.manifest, args.catalog, args.revision, args.lgwebos)
     print(f"Exported {result['published_lists']} of {result['total_lists']} lists ({result['omitted_lists']} empty/incompatible).")
 
 

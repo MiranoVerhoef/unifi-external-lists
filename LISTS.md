@@ -2,8 +2,9 @@
 
 Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-list-community).
 Unsupported regexes and keywords are omitted.
+The [LG webOS tracker list](lists/lgwebostv.txt) comes from [HaGeZi](https://github.com/hagezi/dns-blocklists).
 
-Published lists: **1555** of **1561**.
+Published lists: **1556** of **1562**.
 
 | List | Domains | Skipped regex | Skipped keyword |
 | --- | ---: | ---: | ---: |
@@ -848,6 +849,7 @@ Published lists: **1555** of **1561**.
 | [lethalhardcore](lists/lethalhardcore.txt) | 2 | 0 | 0 |
 | [letsencrypt](lists/letsencrypt.txt) | 3 | 0 | 0 |
 | [lg](lists/lg.txt) | 10 | 0 | 0 |
+| [lgwebostv](lists/lgwebostv.txt) | 462 | 0 | 0 |
 | [lianjia](lists/lianjia.txt) | 5 | 0 | 0 |
 | [liberapay](lists/liberapay.txt) | 2 | 0 | 0 |
 | [libgen](lists/libgen.txt) | 8 | 0 | 0 |

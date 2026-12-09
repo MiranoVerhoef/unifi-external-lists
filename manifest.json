@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
   "upstream_revision": "117f1c1d51b2cabce0a7e9bb6ce4e4861e222550",
-  "total_lists": 1561,
-  "published_lists": 1555,
+  "total_lists": 1562,
+  "published_lists": 1556,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -5898,6 +5898,14 @@
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
+    },
+    "lgwebostv": {
+      "status": "published",
+      "domain_count": 462,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0,
+      "source": "https://github.com/hagezi/dns-blocklists"
     },
     "lianjia": {
       "status": "published",
