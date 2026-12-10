@@ -14,6 +14,8 @@ a.youdao.com
 aaid.umeng.com
 aaxads.com
 acjs.aliyun.com
+ad-cdn.qingting.fm
+ad-cdn.qtfm.cn
 ad-channel.diwodiwo.xyz
 ad-delivery.net
 ad-display.diwodiwo.xyz
@@ -32,7 +34,9 @@ ad.mail.ru
 ad.mi.com
 ad.mobile.youku.com
 ad.ozone.ru
+ad.qingting.fm
 ad.qq.com
+ad.qtfm.cn
 ad.qun.qq.com
 ad.sina.com.cn
 ad.tencentmusic.com
@@ -84,6 +88,8 @@ adjust.io
 adjust.net.in
 adjust.world
 adkwai.com
+adlaunch.qingting.fm
+adlaunch.qtfm.cn
 admetrica.ru
 admob-cn.com
 admob.com

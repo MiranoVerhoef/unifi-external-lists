@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "117f1c1d51b2cabce0a7e9bb6ce4e4861e222550",
+  "upstream_revision": "af726614e140010acaafbc8f2c26899ba048de1e",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -1470,21 +1470,21 @@
     },
     "category-ads": {
       "status": "published",
-      "domain_count": 851,
+      "domain_count": 857,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-all": {
       "status": "published",
-      "domain_count": 911,
+      "domain_count": 917,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-and-telemetry": {
       "status": "published",
-      "domain_count": 892,
+      "domain_count": 898,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1792,7 +1792,7 @@
     },
     "category-entertainment-cn": {
       "status": "published",
-      "domain_count": 961,
+      "domain_count": 968,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8634,
+      "domain_count": 8641,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4193,7 +4193,7 @@
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8634,
+      "domain_count": 8641,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -7883,7 +7883,7 @@
     },
     "qingtingfm": {
       "status": "published",
-      "domain_count": 2,
+      "domain_count": 9,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
