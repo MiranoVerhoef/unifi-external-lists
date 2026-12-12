@@ -235,6 +235,7 @@ ke-info-lgsmartad-com.aws-prd.net
 ke-rdx2-lgtvsdp-com.aws-prd.net
 kg-ad-lgsmartad-com.aws-prd.net
 kg-info-lgsmartad-com.aws-prd.net
+kg-rdx2-lgtvsdp-com.aws-prd.net
 kh-ad-lgsmartad-com.aws-prd.net
 kh-info-lgsmartad-com.aws-prd.net
 kh-rdx2-lgtvsdp-com.aws-prd.net

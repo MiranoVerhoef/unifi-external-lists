@@ -300,6 +300,8 @@ ai-web3.gmo
 ai.google.dev
 ai.meta.com
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aidemos.meta.com
@@ -391,7 +393,9 @@ alivertsm.com
 alivevm.com
 alivevmax.com
 alivevue.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 allizom.net
 allizom.org
@@ -554,7 +558,9 @@ antenna.co.kr
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 antiphishing.nl
 antiphishing.ru
 anydesk.com
@@ -7782,6 +7788,7 @@ web.app
 web.dev
 webappfieldguide.com
 webcams.tv
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 webex.ca
 webex.co.in

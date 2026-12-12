@@ -1,15 +1,21 @@
 ai.google.dev
 ai.studio
+aicode.clients.google.com
+aicode.clients6.google.com
 aicode.googleapis.com
 aida.googleapis.com
 aisandbox-pa.googleapis.com
 aistudio.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity-unleash.goog
 antigravity.google
+antigravity.google.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 appsgenaiserver-pa.clients.google.com
 appsgenaiserver-pa.clients6.google.com
 appsgenaiserver-pa.googleapis.com
@@ -47,4 +53,5 @@ opal.google.com
 proactivebackend-pa.googleapis.com
 robinfrontend-pa.googleapis.com
 stitch.withgoogle.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com

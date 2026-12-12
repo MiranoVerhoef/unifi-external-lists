@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "af726614e140010acaafbc8f2c26899ba048de1e",
+  "upstream_revision": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -434,7 +434,7 @@
     },
     "alphabet": {
       "status": "published",
-      "domain_count": 1094,
+      "domain_count": 1101,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 229,
+      "domain_count": 237,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 229,
+      "domain_count": 237,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8586,
+      "domain_count": 8593,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1694,7 +1694,7 @@
     },
     "category-dev": {
       "status": "published",
-      "domain_count": 702,
+      "domain_count": 706,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25806,
+      "domain_count": 25814,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -4375,21 +4375,21 @@
     },
     "google": {
       "status": "published",
-      "domain_count": 1084,
+      "domain_count": 1091,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
     },
     "google-deepmind": {
       "status": "published",
-      "domain_count": 50,
+      "domain_count": 57,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "google-gemini": {
       "status": "published",
-      "domain_count": 50,
+      "domain_count": 57,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -5901,7 +5901,7 @@
     },
     "lgwebostv": {
       "status": "published",
-      "domain_count": 462,
+      "domain_count": 463,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0,
