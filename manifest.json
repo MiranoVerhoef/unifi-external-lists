@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "51adeaf86cb21c3a32963d9f4a42e2e3d29f7f9c",
+  "upstream_revision": "de0da556efcedcde5a4f8e8499207418de689981",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -434,7 +434,7 @@
     },
     "alphabet": {
       "status": "published",
-      "domain_count": 1101,
+      "domain_count": 1102,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 237,
+      "domain_count": 238,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 237,
+      "domain_count": 238,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1519,7 +1519,7 @@
     },
     "category-ai-ru": {
       "status": "published",
-      "domain_count": 13,
+      "domain_count": 14,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1582,7 +1582,7 @@
     },
     "category-bank-ru": {
       "status": "published",
-      "domain_count": 359,
+      "domain_count": 362,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8593,
+      "domain_count": 8594,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1750,7 +1750,7 @@
     },
     "category-education-ru": {
       "status": "published",
-      "domain_count": 20,
+      "domain_count": 21,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1806,7 +1806,7 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 663,
+      "domain_count": 666,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
@@ -1918,7 +1918,7 @@
     },
     "category-ip-geo-detect": {
       "status": "published",
-      "domain_count": 1703,
+      "domain_count": 1704,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2142,7 +2142,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2445,
+      "domain_count": 2454,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25814,
+      "domain_count": 25818,
       "skipped_regex": 158,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -4375,21 +4375,21 @@
     },
     "google": {
       "status": "published",
-      "domain_count": 1091,
+      "domain_count": 1092,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
     },
     "google-deepmind": {
       "status": "published",
-      "domain_count": 57,
+      "domain_count": 58,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "google-gemini": {
       "status": "published",
-      "domain_count": 57,
+      "domain_count": 58,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9199,7 +9199,7 @@
     },
     "tbank-ru": {
       "status": "published",
-      "domain_count": 112,
+      "domain_count": 114,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

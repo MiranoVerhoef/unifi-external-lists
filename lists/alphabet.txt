@@ -283,6 +283,7 @@ foofle.com
 froogle.com
 fuchsia.dev
 g-tun.com
+g.ai
 g.cn
 g.co
 g.dev
