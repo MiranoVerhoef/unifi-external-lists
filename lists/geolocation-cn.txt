@@ -432,7 +432,6 @@
 8m2.net
 8n82b.cn
 8uri.cn
-900.la
 900cha.com
 91.com
 917.com
@@ -4656,7 +4655,6 @@ kuaikanmanhua.com
 kuailepipixia.com
 kuaishou.cn
 kuaishou.com
-kuaishou.httpdns.pro
 kuaishouapps.com
 kuaishoupay.com
 kuaishouzt.com

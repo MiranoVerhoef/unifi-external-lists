@@ -227,6 +227,7 @@ trae.ai
 tripo3d.ai
 turn.livekit.cloud
 typesafe.ai
+undetectable.ai
 vibes.ai
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com

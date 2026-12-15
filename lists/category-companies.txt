@@ -2800,6 +2800,7 @@ dotnetcli.trafficmanager.net
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 douwriteright.com
 download.developer.apple.com
@@ -7383,6 +7384,7 @@ timelinestoryteller.com
 timestamp.apple.com
 timeweb.cloud
 timeweb.com
+timeweb.org
 timeweb.tech
 timewebcloud.kz
 tinkerboxapp.com
@@ -7453,6 +7455,9 @@ tv.applemusic.com
 tvappstore.net
 tvoyodbo.online
 tvpromise.com
+tw1.ru
+tw1.su
+twc1.net
 twcstorage.ru
 tweakadmin.com
 tweakfilms.com
@@ -7820,6 +7825,7 @@ webobjects.net
 webpass.net
 webpkgcache.com
 webrtc.org
+webtm.ru
 webtoons.com
 webtoonscorp.com
 webvisor.com
@@ -8394,6 +8400,7 @@ yourfantasybeginsnow.com
 yourmonsterbeats.com
 yourvserver.net
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae

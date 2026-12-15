@@ -241,6 +241,7 @@ docs.new
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 download.mlcc.google.com
 download.tensorflow.google.com
@@ -929,6 +930,7 @@ xn--ngstr-lra8j.com
 xn--p8j9a0d9c9a.xn--q9jyb4c
 xplr.co
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae

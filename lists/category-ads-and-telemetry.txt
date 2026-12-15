@@ -369,7 +369,6 @@ cupid.iqiyi.com
 cxhub.ru
 da.hunantv.com
 da.mgtv.com
-data.flurry.com
 data.microsoft.com
 data.mistat.india.xiaomi.com
 data.mistat.intl.xiaomi.com
@@ -391,6 +390,7 @@ disney.my.sentry.io
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 drmcmm.baidu.com
 dt.dbankcloud.ru
@@ -429,6 +429,7 @@ fenxi.com
 firebase-settings.crashlytics.com
 firebaselogging-pa.googleapis.com
 firebaselogging.googleapis.com
+flurry.com
 fourier.taobao.com
 fout.jp
 fpb.sohu.com

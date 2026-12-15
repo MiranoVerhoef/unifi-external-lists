@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "de0da556efcedcde5a4f8e8499207418de689981",
+  "upstream_revision": "ed62611d7bee44136a630e233c29e4cd07cf155c",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -413,14 +413,14 @@
     },
     "aliyun": {
       "status": "published",
-      "domain_count": 89,
+      "domain_count": 90,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "aliyun-drive": {
       "status": "published",
-      "domain_count": 6,
+      "domain_count": 5,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -434,7 +434,7 @@
     },
     "alphabet": {
       "status": "published",
-      "domain_count": 1102,
+      "domain_count": 1104,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -1470,21 +1470,21 @@
     },
     "category-ads": {
       "status": "published",
-      "domain_count": 857,
+      "domain_count": 856,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-all": {
       "status": "published",
-      "domain_count": 917,
+      "domain_count": 916,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ads-and-telemetry": {
       "status": "published",
-      "domain_count": 898,
+      "domain_count": 899,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 238,
+      "domain_count": 239,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 238,
+      "domain_count": 239,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8594,
+      "domain_count": 8601,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1785,7 +1785,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2163,
+      "domain_count": 2164,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -1904,7 +1904,7 @@
     },
     "category-httpdns-cn": {
       "status": "published",
-      "domain_count": 50,
+      "domain_count": 49,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2009,7 +2009,7 @@
     },
     "category-netdisk-cn": {
       "status": "published",
-      "domain_count": 91,
+      "domain_count": 90,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2142,7 +2142,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2454,
+      "domain_count": 2459,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -2254,7 +2254,7 @@
     },
     "category-telemetry": {
       "status": "published",
-      "domain_count": 239,
+      "domain_count": 241,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8641,
+      "domain_count": 8639,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25818,
-      "skipped_regex": 158,
+      "domain_count": 25827,
+      "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8641,
+      "domain_count": 8639,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -4375,7 +4375,7 @@
     },
     "google": {
       "status": "published",
-      "domain_count": 1092,
+      "domain_count": 1094,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -7162,8 +7162,8 @@
     },
     "okaapps": {
       "status": "published",
-      "domain_count": 1,
-      "skipped_regex": 1,
+      "domain_count": 2,
+      "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
@@ -9486,7 +9486,7 @@
     },
     "timeweb": {
       "status": "published",
-      "domain_count": 5,
+      "domain_count": 10,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10711,7 +10711,7 @@
     },
     "youtube": {
       "status": "published",
-      "domain_count": 177,
+      "domain_count": 178,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1

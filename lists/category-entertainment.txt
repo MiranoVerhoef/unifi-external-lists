@@ -1976,6 +1976,7 @@ yostar.net
 yostarplat.com
 yourfantasybeginsnow.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae

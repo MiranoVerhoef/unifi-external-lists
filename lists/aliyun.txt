@@ -4,6 +4,7 @@ adash.man.aliyuncs.com
 alibabadns.com
 alicdn.com
 alicloudapi.com
+alicloudccp.com
 alidayu.com
 alidns.com
 aligfwaf.com

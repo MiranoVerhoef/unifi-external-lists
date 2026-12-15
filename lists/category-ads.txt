@@ -2,7 +2,6 @@
 1l-hit.vkplay.ru
 2mdn-cn.net
 2mdn.net
-51.la
 51y5.net
 a.adtng.com
 a.alimama.cn
@@ -355,7 +354,6 @@ cupid.iqiyi.com
 cxhub.ru
 da.hunantv.com
 da.mgtv.com
-data.flurry.com
 data.mistat.india.xiaomi.com
 data.mistat.intl.xiaomi.com
 data.mistat.rus.xiaomi.com
@@ -368,6 +366,7 @@ disney.my.sentry.io
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 drmcmm.baidu.com
 dt.dbankcloud.ru

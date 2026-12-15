@@ -7147,6 +7147,7 @@ dotnetcli.trafficmanager.net
 doubleclick-cn.net
 doubleclick.cn
 doubleclick.com
+doubleclick.ne.jp
 doubleclick.net
 doufurufabu.xyz
 doujin-eromanga.com
@@ -22055,6 +22056,7 @@ timestalks.com
 timestamp.apple.com
 timeweb.cloud
 timeweb.com
+timeweb.org
 timeweb.tech
 timewebcloud.kz
 timi1.me
@@ -22460,8 +22462,11 @@ tvmost.com.hk
 tvnaviweb.jp
 tvoyodbo.online
 tvpromise.com
+tw1.ru
+tw1.su
 tw985.com
 twavking.com
+twc1.net
 twca.com.tw
 twcomix.com
 twcstorage.ru
@@ -22670,6 +22675,7 @@ uncensoredhentai.xxx
 uncensoredsexparties.com
 underhentai.net
 underlords.com
+undetectable.ai
 unext-info.jp
 unext.co.jp
 unext.jp
@@ -23941,6 +23947,7 @@ webpass.net
 webpkgcache.com
 webrtc.org
 website-files.com
+webtm.ru
 webtoons.com
 webtoonscorp.com
 webtype.com
@@ -25429,6 +25436,7 @@ youtooz.com
 youtrack.cloud
 youtrannytube.com
 youtu.be
+youtube-3rd-party.com
 youtube-nocookie.com
 youtube-ui.l.google.com
 youtube.ae
@@ -25709,6 +25717,7 @@ zert.ch
 zettai-ero.com
 zftksc.cdn-settings.appsflyersdk.com
 zftksc.launches.appsflyersdk.com
+zh.okaapps.com
 zh99.net
 zhaimankan.com
 zhainanjidi.xyz
