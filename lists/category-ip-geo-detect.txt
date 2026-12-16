@@ -48,6 +48,7 @@ adresseip.org
 am.i.mullvad.net
 api-bdc.io
 api-bdc.net
+api.beacondb.net
 apiip.ir
 apiip.net
 apip.cc

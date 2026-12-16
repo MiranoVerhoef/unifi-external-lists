@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
+  "upstream_revision": "345470dac5b0f053cfa7733a93a8fc5858baed67",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -1498,21 +1498,21 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 239,
+      "domain_count": 241,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 239,
+      "domain_count": 241,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-cn": {
       "status": "published",
-      "domain_count": 131,
+      "domain_count": 133,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1701,7 +1701,7 @@
     },
     "category-dev-cn": {
       "status": "published",
-      "domain_count": 148,
+      "domain_count": 149,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1918,7 +1918,7 @@
     },
     "category-ip-geo-detect": {
       "status": "published",
-      "domain_count": 1704,
+      "domain_count": 1705,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8639,
+      "domain_count": 8642,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25827,
+      "domain_count": 25829,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8639,
+      "domain_count": 8642,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -4263,7 +4263,7 @@
     },
     "gitee": {
       "status": "published",
-      "domain_count": 3,
+      "domain_count": 4,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -7232,7 +7232,7 @@
     },
     "openai": {
       "status": "published",
-      "domain_count": 28,
+      "domain_count": 29,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -7337,7 +7337,7 @@
     },
     "oschina": {
       "status": "published",
-      "domain_count": 4,
+      "domain_count": 5,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
