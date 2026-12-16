@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "ed62611d7bee44136a630e233c29e4cd07cf155c",
+  "upstream_revision": "fbb87d2f0aae61a10d7c06287e97bf3ef120f701",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -2142,7 +2142,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2459,
+      "domain_count": 2461,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
