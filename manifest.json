@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "345470dac5b0f053cfa7733a93a8fc5858baed67",
+  "upstream_revision": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
   "total_lists": 1562,
   "published_lists": 1556,
   "omitted_lists": 6,
@@ -609,7 +609,7 @@
     },
     "apple": {
       "status": "published",
-      "domain_count": 1689,
+      "domain_count": 1691,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
@@ -630,7 +630,7 @@
     },
     "apple-music": {
       "status": "published",
-      "domain_count": 17,
+      "domain_count": 18,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8601,
+      "domain_count": 8603,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1785,7 +1785,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2164,
+      "domain_count": 2166,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25829,
+      "domain_count": 25831,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -5292,7 +5292,7 @@
     },
     "itunes": {
       "status": "published",
-      "domain_count": 99,
+      "domain_count": 100,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
