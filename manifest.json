@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "d54562a1d8260b1e2a7391985caaa9f3b5b03174",
+  "upstream_revision": "eed93f0164d3309ec4e987dbac484223820e1b14",
   "total_lists": 1563,
   "published_lists": 1557,
   "omitted_lists": 6,
@@ -1806,10 +1806,10 @@
     },
     "category-finance": {
       "status": "published",
-      "domain_count": 666,
+      "domain_count": 1275,
       "skipped_regex": 0,
       "skipped_keyword": 0,
-      "skipped_invalid_or_single_label": 1
+      "skipped_invalid_or_single_label": 2
     },
     "category-flight-simulator": {
       "status": "published",
