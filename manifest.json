@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "a66d7331c93a0268eb9517b57ca288d1e05f9722",
-  "total_lists": 1562,
-  "published_lists": 1556,
+  "upstream_revision": "d54562a1d8260b1e2a7391985caaa9f3b5b03174",
+  "total_lists": 1563,
+  "published_lists": 1557,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 241,
+      "domain_count": 249,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 241,
+      "domain_count": 249,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1694,7 +1694,7 @@
     },
     "category-dev": {
       "status": "published",
-      "domain_count": 706,
+      "domain_count": 739,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -1722,7 +1722,7 @@
     },
     "category-ecommerce": {
       "status": "published",
-      "domain_count": 1326,
+      "domain_count": 1328,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 4
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8642,
+      "domain_count": 8644,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25831,
+      "domain_count": 25846,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8642,
+      "domain_count": 8644,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -4437,6 +4437,13 @@
       "skipped_invalid_or_single_label": 0
     },
     "goproxy": {
+      "status": "published",
+      "domain_count": 2,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "goqsystem": {
       "status": "published",
       "domain_count": 2,
       "skipped_regex": 0,
@@ -9948,7 +9955,7 @@
     },
     "vercel": {
       "status": "published",
-      "domain_count": 27,
+      "domain_count": 32,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

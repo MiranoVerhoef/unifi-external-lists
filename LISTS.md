@@ -4,7 +4,7 @@ Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-lis
 Unsupported regexes and keywords are omitted.
 The [LG webOS tracker list](lists/lgwebostv.txt) comes from [HaGeZi](https://github.com/hagezi/dns-blocklists).
 
-Published lists: **1556** of **1562**.
+Published lists: **1557** of **1563**.
 
 | List | Domains | Skipped regex | Skipped keyword |
 | --- | ---: | ---: | ---: |
@@ -221,8 +221,8 @@ Published lists: **1556** of **1562**.
 | [category-ads-all](lists/category-ads-all.txt) | 916 | 1 | 0 |
 | [category-ads-and-telemetry](lists/category-ads-and-telemetry.txt) | 899 | 1 | 0 |
 | [category-ads-ir](lists/category-ads-ir.txt) | 7 | 0 | 0 |
-| [category-ai-!cn](lists/category-ai-!cn.txt) | 241 | 1 | 0 |
-| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 241 | 1 | 0 |
+| [category-ai-!cn](lists/category-ai-!cn.txt) | 249 | 1 | 0 |
+| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 249 | 1 | 0 |
 | [category-ai-cn](lists/category-ai-cn.txt) | 133 | 0 | 0 |
 | [category-ai-ru](lists/category-ai-ru.txt) | 14 | 0 | 0 |
 | [category-android-app-download](lists/category-android-app-download.txt) | 11 | 0 | 0 |
@@ -249,11 +249,11 @@ Published lists: **1556** of **1562**.
 | [category-container](lists/category-container.txt) | 9 | 1 | 0 |
 | [category-cryptocurrency](lists/category-cryptocurrency.txt) | 247 | 0 | 0 |
 | [category-ddns](lists/category-ddns.txt) | 111 | 0 | 0 |
-| [category-dev](lists/category-dev.txt) | 706 | 1 | 0 |
+| [category-dev](lists/category-dev.txt) | 739 | 1 | 0 |
 | [category-dev-cn](lists/category-dev-cn.txt) | 149 | 0 | 0 |
 | [category-documents-cn](lists/category-documents-cn.txt) | 23 | 0 | 0 |
 | [category-doh](lists/category-doh.txt) | 127 | 0 | 0 |
-| [category-ecommerce](lists/category-ecommerce.txt) | 1326 | 0 | 0 |
+| [category-ecommerce](lists/category-ecommerce.txt) | 1328 | 0 | 0 |
 | [category-ecommerce-ru](lists/category-ecommerce-ru.txt) | 201 | 0 | 0 |
 | [category-education-cn](lists/category-education-cn.txt) | 214 | 0 | 0 |
 | [category-education-ir](lists/category-education-ir.txt) | 10 | 0 | 0 |
@@ -387,7 +387,7 @@ Published lists: **1556** of **1562**.
 | [cloudns](lists/cloudns.txt) | 2 | 0 | 0 |
 | [clubhouse](lists/clubhouse.txt) | 3 | 0 | 0 |
 | [cmb](lists/cmb.txt) | 22 | 0 | 0 |
-| [cn](lists/cn.txt) | 8642 | 3 | 0 |
+| [cn](lists/cn.txt) | 8644 | 3 | 0 |
 | [cnb](lists/cnb.txt) | 2 | 0 | 0 |
 | [cnbc](lists/cnbc.txt) | 3 | 0 | 0 |
 | [cnbeta](lists/cnbeta.txt) | 3 | 0 | 0 |
@@ -605,8 +605,8 @@ Published lists: **1556** of **1562**.
 | [geetest](lists/geetest.txt) | 2 | 0 | 0 |
 | [gemfury](lists/gemfury.txt) | 6 | 0 | 0 |
 | [genotek-ru](lists/genotek-ru.txt) | 9 | 0 | 0 |
-| [geolocation-!cn](lists/geolocation-!cn.txt) | 25831 | 157 | 0 |
-| [geolocation-cn](lists/geolocation-cn.txt) | 8642 | 3 | 0 |
+| [geolocation-!cn](lists/geolocation-!cn.txt) | 25846 | 157 | 0 |
+| [geolocation-cn](lists/geolocation-cn.txt) | 8644 | 3 | 0 |
 | [gettyimages](lists/gettyimages.txt) | 25 | 0 | 0 |
 | [getui](lists/getui.txt) | 7 | 0 | 0 |
 | [gfycat](lists/gfycat.txt) | 1 | 0 | 0 |
@@ -641,6 +641,7 @@ Published lists: **1556** of **1562**.
 | [google-trust-services](lists/google-trust-services.txt) | 12 | 0 | 0 |
 | [googlefcm](lists/googlefcm.txt) | 12 | 0 | 0 |
 | [goproxy](lists/goproxy.txt) | 2 | 0 | 0 |
+| [goqsystem](lists/goqsystem.txt) | 2 | 0 | 0 |
 | [gracg](lists/gracg.txt) | 2 | 0 | 0 |
 | [grafanalabs](lists/grafanalabs.txt) | 2 | 0 | 0 |
 | [grapheneos](lists/grapheneos.txt) | 16 | 0 | 0 |
@@ -1422,7 +1423,7 @@ Published lists: **1556** of **1562**.
 | [vaptcha](lists/vaptcha.txt) | 2 | 0 | 0 |
 | [vatsim](lists/vatsim.txt) | 25 | 0 | 0 |
 | [veet](lists/veet.txt) | 45 | 0 | 0 |
-| [vercel](lists/vercel.txt) | 27 | 0 | 0 |
+| [vercel](lists/vercel.txt) | 32 | 0 | 0 |
 | [verisign](lists/verisign.txt) | 33 | 0 | 0 |
 | [verisign-pki](lists/verisign-pki.txt) | 50 | 0 | 0 |
 | [verizon](lists/verizon.txt) | 15 | 0 | 0 |
