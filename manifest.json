@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "eed93f0164d3309ec4e987dbac484223820e1b14",
-  "total_lists": 1563,
-  "published_lists": 1557,
+  "upstream_revision": "99cde8bde28579f70aeeadbaa338e7e85a2f3b40",
+  "total_lists": 1564,
+  "published_lists": 1558,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -1498,21 +1498,21 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 249,
+      "domain_count": 250,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 249,
+      "domain_count": 250,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-cn": {
       "status": "published",
-      "domain_count": 133,
+      "domain_count": 140,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8603,
+      "domain_count": 8611,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -2660,7 +2660,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8644,
+      "domain_count": 8651,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4186,14 +4186,14 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25846,
+      "domain_count": 25855,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8644,
+      "domain_count": 8651,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17
@@ -6659,6 +6659,13 @@
     "mozilla": {
       "status": "published",
       "domain_count": 77,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
+    "mrbeast": {
+      "status": "published",
+      "domain_count": 8,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -10529,14 +10536,14 @@
     },
     "xiaomi": {
       "status": "published",
-      "domain_count": 75,
+      "domain_count": 77,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "xiaomi-ai": {
       "status": "published",
-      "domain_count": 3,
+      "domain_count": 5,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

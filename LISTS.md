@@ -4,7 +4,7 @@ Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-lis
 Unsupported regexes and keywords are omitted.
 The [LG webOS tracker list](lists/lgwebostv.txt) comes from [HaGeZi](https://github.com/hagezi/dns-blocklists).
 
-Published lists: **1557** of **1563**.
+Published lists: **1558** of **1564**.
 
 | List | Domains | Skipped regex | Skipped keyword |
 | --- | ---: | ---: | ---: |
@@ -221,9 +221,9 @@ Published lists: **1557** of **1563**.
 | [category-ads-all](lists/category-ads-all.txt) | 916 | 1 | 0 |
 | [category-ads-and-telemetry](lists/category-ads-and-telemetry.txt) | 899 | 1 | 0 |
 | [category-ads-ir](lists/category-ads-ir.txt) | 7 | 0 | 0 |
-| [category-ai-!cn](lists/category-ai-!cn.txt) | 249 | 1 | 0 |
-| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 249 | 1 | 0 |
-| [category-ai-cn](lists/category-ai-cn.txt) | 133 | 0 | 0 |
+| [category-ai-!cn](lists/category-ai-!cn.txt) | 250 | 1 | 0 |
+| [category-ai-chat-!cn](lists/category-ai-chat-!cn.txt) | 250 | 1 | 0 |
+| [category-ai-cn](lists/category-ai-cn.txt) | 140 | 0 | 0 |
 | [category-ai-ru](lists/category-ai-ru.txt) | 14 | 0 | 0 |
 | [category-android-app-download](lists/category-android-app-download.txt) | 11 | 0 | 0 |
 | [category-anticensorship](lists/category-anticensorship.txt) | 128 | 0 | 0 |
@@ -244,7 +244,7 @@ Published lists: **1557** of **1563**.
 | [category-cn-expat](lists/category-cn-expat.txt) | 387 | 0 | 0 |
 | [category-collaborate-cn](lists/category-collaborate-cn.txt) | 26 | 0 | 0 |
 | [category-communication](lists/category-communication.txt) | 160 | 0 | 0 |
-| [category-companies](lists/category-companies.txt) | 8603 | 6 | 0 |
+| [category-companies](lists/category-companies.txt) | 8611 | 6 | 0 |
 | [category-consent-management](lists/category-consent-management.txt) | 14 | 0 | 0 |
 | [category-container](lists/category-container.txt) | 9 | 1 | 0 |
 | [category-cryptocurrency](lists/category-cryptocurrency.txt) | 247 | 0 | 0 |
@@ -387,7 +387,7 @@ Published lists: **1557** of **1563**.
 | [cloudns](lists/cloudns.txt) | 2 | 0 | 0 |
 | [clubhouse](lists/clubhouse.txt) | 3 | 0 | 0 |
 | [cmb](lists/cmb.txt) | 22 | 0 | 0 |
-| [cn](lists/cn.txt) | 8644 | 3 | 0 |
+| [cn](lists/cn.txt) | 8651 | 3 | 0 |
 | [cnb](lists/cnb.txt) | 2 | 0 | 0 |
 | [cnbc](lists/cnbc.txt) | 3 | 0 | 0 |
 | [cnbeta](lists/cnbeta.txt) | 3 | 0 | 0 |
@@ -605,8 +605,8 @@ Published lists: **1557** of **1563**.
 | [geetest](lists/geetest.txt) | 2 | 0 | 0 |
 | [gemfury](lists/gemfury.txt) | 6 | 0 | 0 |
 | [genotek-ru](lists/genotek-ru.txt) | 9 | 0 | 0 |
-| [geolocation-!cn](lists/geolocation-!cn.txt) | 25846 | 157 | 0 |
-| [geolocation-cn](lists/geolocation-cn.txt) | 8644 | 3 | 0 |
+| [geolocation-!cn](lists/geolocation-!cn.txt) | 25855 | 157 | 0 |
+| [geolocation-cn](lists/geolocation-cn.txt) | 8651 | 3 | 0 |
 | [gettyimages](lists/gettyimages.txt) | 25 | 0 | 0 |
 | [getui](lists/getui.txt) | 7 | 0 | 0 |
 | [gfycat](lists/gfycat.txt) | 1 | 0 | 0 |
@@ -958,6 +958,7 @@ Published lists: **1557** of **1563**.
 | [movefree](lists/movefree.txt) | 7 | 0 | 0 |
 | [moxing](lists/moxing.txt) | 2 | 0 | 0 |
 | [mozilla](lists/mozilla.txt) | 77 | 0 | 0 |
+| [mrbeast](lists/mrbeast.txt) | 8 | 0 | 0 |
 | [msi](lists/msi.txt) | 2 | 0 | 0 |
 | [msn](lists/msn.txt) | 21 | 0 | 0 |
 | [mts-ru](lists/mts-ru.txt) | 15 | 0 | 0 |
@@ -1505,8 +1506,8 @@ Published lists: **1557** of **1563**.
 | [xhamster](lists/xhamster.txt) | 19 | 0 | 0 |
 | [xiaoheihe](lists/xiaoheihe.txt) | 8 | 0 | 0 |
 | [xiaohongshu](lists/xiaohongshu.txt) | 12 | 0 | 0 |
-| [xiaomi](lists/xiaomi.txt) | 75 | 0 | 0 |
-| [xiaomi-ai](lists/xiaomi-ai.txt) | 3 | 0 | 0 |
+| [xiaomi](lists/xiaomi.txt) | 77 | 0 | 0 |
+| [xiaomi-ai](lists/xiaomi-ai.txt) | 5 | 0 | 0 |
 | [xiaomi-iot](lists/xiaomi-iot.txt) | 4 | 0 | 0 |
 | [xiaoyuzhou](lists/xiaoyuzhou.txt) | 5 | 0 | 0 |
 | [ximalaya](lists/ximalaya.txt) | 5 | 0 | 0 |
