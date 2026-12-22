@@ -16,7 +16,7 @@ Moved the repo to my new account, still the same maintainer!
 **Example: Netflix**
 
 ```text
-https://raw.githubusercontent.com/MiranoVerhoef/unifi-external-lists/main/lists/netflix.txt
+https://raw.githubusercontent.com/BlameTheDNS/unifi-external-lists/main/lists/netflix.txt
 ```
 
 Other examples: [YouTube](lists/youtube.txt) · [Disney](lists/disney.txt) · [Google](lists/google.txt)
