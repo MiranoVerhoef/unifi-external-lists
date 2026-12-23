@@ -38,6 +38,10 @@ demonii.com
 demonii.si
 dgj055.icu
 dht.bt251.com
+dht.ftorrent.com
+dht.libtorrent.org
+dht.transmissionbt.com
+dht.wifi.pps.univ-paris-diderot.fr
 dler.com
 dler.org
 ehtracker.org
@@ -103,6 +107,9 @@ retracker.spark-rostov.ru
 retracker.telecom.by
 retracker.x2k.ru
 retracker01-msk-virt.corbina.net
+router.bittorrent.com
+router.bt.ouinet.work
+router.utorrent.com
 searchtor.to
 seeders-paradise.org
 seedpeer.net

@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+  "upstream_revision": "2bf8665122405d576138a21d3c7d98858850b3ef",
   "total_lists": 1564,
   "published_lists": 1558,
   "omitted_lists": 6,
@@ -2121,7 +2121,7 @@
     },
     "category-public-tracker": {
       "status": "published",
-      "domain_count": 262,
+      "domain_count": 269,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
