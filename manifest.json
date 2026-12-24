@@ -1,6 +1,6 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "2bf8665122405d576138a21d3c7d98858850b3ef",
+  "upstream_revision": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
   "total_lists": 1564,
   "published_lists": 1558,
   "omitted_lists": 6,
@@ -434,7 +434,7 @@
     },
     "alphabet": {
       "status": "published",
-      "domain_count": 1104,
+      "domain_count": 1107,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
@@ -1043,7 +1043,7 @@
     },
     "binance": {
       "status": "published",
-      "domain_count": 45,
+      "domain_count": 46,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1498,14 +1498,14 @@
     },
     "category-ai-!cn": {
       "status": "published",
-      "domain_count": 250,
+      "domain_count": 253,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "category-ai-chat-!cn": {
       "status": "published",
-      "domain_count": 250,
+      "domain_count": 253,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1659,7 +1659,7 @@
     },
     "category-companies": {
       "status": "published",
-      "domain_count": 8611,
+      "domain_count": 8614,
       "skipped_regex": 6,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 52
@@ -1680,7 +1680,7 @@
     },
     "category-cryptocurrency": {
       "status": "published",
-      "domain_count": 247,
+      "domain_count": 248,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1694,7 +1694,7 @@
     },
     "category-dev": {
       "status": "published",
-      "domain_count": 739,
+      "domain_count": 741,
       "skipped_regex": 1,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 2
@@ -1785,7 +1785,7 @@
     },
     "category-entertainment": {
       "status": "published",
-      "domain_count": 2189,
+      "domain_count": 2190,
       "skipped_regex": 10,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 6
@@ -1799,7 +1799,7 @@
     },
     "category-entertainment-ru": {
       "status": "published",
-      "domain_count": 36,
+      "domain_count": 37,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -1827,7 +1827,7 @@
     },
     "category-forums": {
       "status": "published",
-      "domain_count": 114,
+      "domain_count": 115,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -2142,7 +2142,7 @@
     },
     "category-ru": {
       "status": "published",
-      "domain_count": 2462,
+      "domain_count": 2463,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 12
@@ -4186,7 +4186,7 @@
     },
     "geolocation-!cn": {
       "status": "published",
-      "domain_count": 25878,
+      "domain_count": 25886,
       "skipped_regex": 157,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 73
@@ -4375,21 +4375,21 @@
     },
     "google": {
       "status": "published",
-      "domain_count": 1094,
+      "domain_count": 1097,
       "skipped_regex": 2,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 14
     },
     "google-deepmind": {
       "status": "published",
-      "domain_count": 58,
+      "domain_count": 61,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
     },
     "google-gemini": {
       "status": "published",
-      "domain_count": 58,
+      "domain_count": 61,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -8065,7 +8065,7 @@
     },
     "reddit": {
       "status": "published",
-      "domain_count": 12,
+      "domain_count": 13,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -9962,7 +9962,7 @@
     },
     "vercel": {
       "status": "published",
-      "domain_count": 32,
+      "domain_count": 34,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0

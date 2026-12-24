@@ -1,4 +1,5 @@
 agentclientprotocol.com
+ai.dev
 ai.google.dev
 ai.meta.com
 ai.studio
@@ -13,6 +14,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 ant.dev
 anthropic.com
 anthropic.team

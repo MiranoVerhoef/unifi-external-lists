@@ -22,6 +22,7 @@ advertiserscommunity.com
 adwords-community.com
 adwords.com
 adwordsexpress.com
+ai.dev
 ai.google.dev
 ai.studio
 aicode.clients.google.com
@@ -34,6 +35,8 @@ alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
 alt3-mtalk.google.com
