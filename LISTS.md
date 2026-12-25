@@ -4,7 +4,7 @@ Generated from [V2Fly domain-list-community](https://github.com/v2fly/domain-lis
 Unsupported regexes and keywords are omitted.
 The [LG webOS tracker list](lists/lgwebostv.txt) comes from [HaGeZi](https://github.com/hagezi/dns-blocklists).
 
-Published lists: **1558** of **1564**.
+Published lists: **1559** of **1565**.
 
 | List | Domains | Skipped regex | Skipped keyword |
 | --- | ---: | ---: | ---: |
@@ -238,6 +238,7 @@ Published lists: **1558** of **1564**.
 | [category-blog-cn](lists/category-blog-cn.txt) | 25 | 0 | 0 |
 | [category-bourse-ir](lists/category-bourse-ir.txt) | 48 | 0 | 0 |
 | [category-browser-!cn](lists/category-browser-!cn.txt) | 36 | 0 | 0 |
+| [category-captcha](lists/category-captcha.txt) | 55 | 0 | 0 |
 | [category-cas](lists/category-cas.txt) | 258 | 0 | 0 |
 | [category-cdn-!cn](lists/category-cdn-!cn.txt) | 197 | 0 | 0 |
 | [category-cdn-cn](lists/category-cdn-cn.txt) | 99 | 0 | 0 |
@@ -387,7 +388,7 @@ Published lists: **1558** of **1564**.
 | [cloudns](lists/cloudns.txt) | 2 | 0 | 0 |
 | [clubhouse](lists/clubhouse.txt) | 3 | 0 | 0 |
 | [cmb](lists/cmb.txt) | 22 | 0 | 0 |
-| [cn](lists/cn.txt) | 8651 | 3 | 0 |
+| [cn](lists/cn.txt) | 8653 | 3 | 0 |
 | [cnb](lists/cnb.txt) | 2 | 0 | 0 |
 | [cnbc](lists/cnbc.txt) | 3 | 0 | 0 |
 | [cnbeta](lists/cnbeta.txt) | 3 | 0 | 0 |
@@ -602,11 +603,11 @@ Published lists: **1558** of **1564**.
 | [gannett](lists/gannett.txt) | 5 | 0 | 0 |
 | [garena](lists/garena.txt) | 16 | 0 | 0 |
 | [gateio](lists/gateio.txt) | 8 | 0 | 0 |
-| [geetest](lists/geetest.txt) | 2 | 0 | 0 |
+| [geetest](lists/geetest.txt) | 4 | 0 | 0 |
 | [gemfury](lists/gemfury.txt) | 6 | 0 | 0 |
 | [genotek-ru](lists/genotek-ru.txt) | 9 | 0 | 0 |
 | [geolocation-!cn](lists/geolocation-!cn.txt) | 25886 | 157 | 0 |
-| [geolocation-cn](lists/geolocation-cn.txt) | 8651 | 3 | 0 |
+| [geolocation-cn](lists/geolocation-cn.txt) | 8653 | 3 | 0 |
 | [gettyimages](lists/gettyimages.txt) | 25 | 0 | 0 |
 | [getui](lists/getui.txt) | 7 | 0 | 0 |
 | [gfycat](lists/gfycat.txt) | 1 | 0 | 0 |

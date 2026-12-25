@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/v2fly/domain-list-community",
-  "upstream_revision": "b5a7d40b2d852bd5021a053bd6149c6c6a0db18c",
-  "total_lists": 1564,
-  "published_lists": 1558,
+  "upstream_revision": "2c22408bf551d648cad456c14499ca7a508e8952",
+  "total_lists": 1565,
+  "published_lists": 1559,
   "omitted_lists": 6,
   "lists": {
     "0x0": {
@@ -1615,6 +1615,13 @@
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 1
     },
+    "category-captcha": {
+      "status": "published",
+      "domain_count": 55,
+      "skipped_regex": 0,
+      "skipped_keyword": 0,
+      "skipped_invalid_or_single_label": 0
+    },
     "category-cas": {
       "status": "published",
       "domain_count": 258,
@@ -2660,7 +2667,7 @@
     },
     "cn": {
       "status": "published",
-      "domain_count": 8651,
+      "domain_count": 8653,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 48
@@ -4165,7 +4172,7 @@
     },
     "geetest": {
       "status": "published",
-      "domain_count": 2,
+      "domain_count": 4,
       "skipped_regex": 0,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 0
@@ -4193,7 +4200,7 @@
     },
     "geolocation-cn": {
       "status": "published",
-      "domain_count": 8651,
+      "domain_count": 8653,
       "skipped_regex": 3,
       "skipped_keyword": 0,
       "skipped_invalid_or_single_label": 17

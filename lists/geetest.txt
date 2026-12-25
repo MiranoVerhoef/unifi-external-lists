@@ -1,2 +1,4 @@
 geetest.com
 geetest.datasink.sensorsdata.cn
+geevisit.com
+gsensebot.com
